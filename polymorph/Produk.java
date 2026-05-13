@@ -9,6 +9,10 @@ public abstract class Produk {
         this.stok = stok;
     }
 
+    public void setStok(int jmlhBeli) {
+        this.stok = stok - jmlhBeli;
+    }
+
     
     
 }
