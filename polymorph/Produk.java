@@ -16,6 +16,10 @@ public abstract class Produk {
         return stok;
     }
 
+    public void tampilInfo() {
+        
+    }
+
     
     
 }
