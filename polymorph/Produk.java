@@ -20,6 +20,7 @@ public abstract class Produk {
         System.out.println("=====Produk===== " );
         System.out.println("Nama: " + nama);
         System.out.println("Harga: " + harga);
+        System.out.println("Stok: " + stok);
         
         
     }
