@@ -12,6 +12,9 @@ public abstract class Produk {
     public void setStok(int jmlhBeli) {
         this.stok = stok - jmlhBeli;
     }
+    public int getStok() {
+        return stok;
+    }
 
     
     
