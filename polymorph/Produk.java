@@ -3,6 +3,8 @@ public abstract class Produk {
      private double harga;
         private int stok;
 
+    public Produk(String nama, double harga, int stok) {
+
     
     
 }
