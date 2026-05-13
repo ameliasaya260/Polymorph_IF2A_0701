@@ -18,6 +18,7 @@ public abstract class Produk {
 
     public void tampilInfo() {
         System.out.println("=====Produk===== " );
+        System.out.println("Nama: " + nama);
         
         
     }
