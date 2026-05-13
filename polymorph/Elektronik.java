@@ -12,5 +12,11 @@ public class Elektronik extends Produk {
         return hitungTotalHarga(jmlhBeli) * 0.85;
     }
 
+    @Override
+    public void tampilInfo() {
+        super.tampilInfo();
+        System.out.println("Garansi: " + garansi + " Tahun");
+    }
+
     
 }
