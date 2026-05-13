@@ -24,6 +24,10 @@ public abstract class Produk {
         
         
     }
+    public double hitungTotalHarga(int jmlhBeli) {
+        return harga * jmlhBeli;
+    }
+    public abstract double hitungHargaAkhir(int jmlhBeli);
 
     
     
